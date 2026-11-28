@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1000" width="400" height="1000" role="img" aria-label="Svarainių trauktinės butelis">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.18" stop-color="#1c1c1e"/>
+      <stop offset="0.32" stop-color="#2b2b2e"/>
+      <stop offset="0.55" stop-color="#0d0d0e"/>
+      <stop offset="0.85" stop-color="#141416"/>
+      <stop offset="1" stop-color="#030303"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" x2="1">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.3" stop-color="#2a2a2c"/>
+      <stop offset="0.6" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" x2="1">
+      <stop offset="0" stop-color="#8d8d90"/>
+      <stop offset="0.3" stop-color="#f2f2f2"/>
+      <stop offset="0.6" stop-color="#c4c4c6"/>
+      <stop offset="1" stop-color="#6e6e72"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" x2="1">
+      <stop offset="0" stop-color="#d9ccb2"/>
+      <stop offset="0.35" stop-color="#f4ecdb"/>
+      <stop offset="0.7" stop-color="#ece1ca"/>
+      <stop offset="1" stop-color="#c9b994"/>
+    </linearGradient>
+    <radialGradient id="cherry" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#e0445a"/>
+      <stop offset="0.55" stop-color="#9c1730"/>
+      <stop offset="1" stop-color="#4a0614"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="ring" d="M200,520 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/>
+    <clipPath id="bottleClip">
+      <path d="M170 150 L170 330 C170 385 70 400 70 470 L70 942 Q70 972 100 972 L300 972 Q330 972 330 942 L330 470 C330 400 230 385 230 330 L230 150 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- shadow -->
+  <ellipse cx="200" cy="978" rx="150" ry="14" fill="#000" opacity="0.35"/>
+
+  <!-- bottle body -->
+  <path d="M170 150 L170 330 C170 385 70 400 70 470 L70 942 Q70 972 100 972 L300 972 Q330 972 330 942 L330 470 C330 400 230 385 230 330 L230 150 Z" fill="url(#glass)"/>
+  <g clip-path="url(#bottleClip)">
+    <rect x="100" y="140" width="34" height="840" fill="url(#sheen)"/>
+    <rect x="292" y="140" width="10" height="840" fill="url(#sheen)" opacity="0.6"/>
+  </g>
+
+  <!-- neck band with 1798 -->
+  <rect x="168" y="182" width="64" height="132" rx="3" fill="url(#silver)"/>
+  <g stroke="#2a2a2a" stroke-width="1.4" opacity="0.75">
+    <line x1="178" y1="196" x2="178" y2="246"/><line x1="182" y1="196" x2="182" y2="246"/>
+    <line x1="187" y1="196" x2="187" y2="246"/><line x1="190" y1="196" x2="190" y2="246"/>
+    <line x1="196" y1="196" x2="196" y2="246"/><line x1="201" y1="196" x2="201" y2="246"/>
+    <line x1="204" y1="196" x2="204" y2="246"/><line x1="210" y1="196" x2="210" y2="246"/>
+    <line x1="215" y1="196" x2="215" y2="246"/><line x1="221" y1="196" x2="221" y2="246"/>
+  </g>
+  <rect x="168" y="258" width="64" height="2" fill="#2a2a2a" opacity="0.6"/>
+  <text x="200" y="295" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#111" letter-spacing="1">1798</text>
+
+  <!-- cap -->
+  <rect x="163" y="58" width="74" height="108" rx="7" fill="url(#cap)"/>
+  <rect x="163" y="150" width="74" height="10" fill="#000" opacity="0.6"/>
+  <ellipse cx="200" cy="60" rx="37" ry="7" fill="#1e1e20"/>
+
+  <!-- medallion: portrait of the poet -->
+  <circle cx="200" cy="520" r="64" fill="#0a0a0a" stroke="#d8c9a6" stroke-width="2.5"/>
+  <circle cx="200" cy="520" r="40" fill="none" stroke="#d8c9a6" stroke-width="1"/>
+  <text font-family="Georgia, serif" font-size="10.5" fill="#d8c9a6" letter-spacing="2.4">
+    <textPath href="#ring" startOffset="0">ADOMAS MICKEVIČIUS · 1798 · LIETUVA ·</textPath>
+  </text>
+  <g transform="translate(200 524) scale(0.78)" fill="#d8c9a6">
+    <!-- coat / shoulders -->
+    <path d="M-44 46 C-42 26 -26 18 -10 15 L12 15 C28 18 42 26 44 46 Z"/>
+    <!-- neck -->
+    <path d="M-8 0 L8 2 L9 17 L-9 17 Z"/>
+    <!-- face in profile, looking right -->
+    <path d="M-12 -2 C-19 -10 -19 -27 -11 -35 C-3 -42 11 -41 16 -32 C18 -27 18 -23 19 -19 L24 -12 L19 -10 C20 -6 19 -3 16 -1 C13 3 7 6 1 7 L-6 8 Z"/>
+    <!-- voluminous romantic hair -->
+    <path d="M-17 -18 C-31 -24 -30 -46 -12 -50 C0 -56 18 -50 21 -36 C15 -43 5 -42 -1 -36 C-6 -31 -6 -22 -11 -12 C-20 -8 -28 -14 -17 -18 Z"/>
+    <path d="M-2 -30 C-6 -22 -6 -14 -2 -8 C0 -14 0 -22 -2 -30 Z" fill="#0a0a0a"/>
+  </g>
+  <g transform="translate(200 524) scale(0.78)" fill="none" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round">
+    <path d="M-10 17 L0 32 L10 17"/>
+    <path d="M-4 22 L0 28 L4 22"/>
+  </g>
+
+  <!-- front label -->
+  <rect x="92" y="616" width="216" height="270" rx="4" fill="url(#paper)"/>
+  <rect x="101" y="625" width="198" height="252" rx="2" fill="none" stroke="#8a5a0e" stroke-width="1.2"/>
+  <rect x="105" y="629" width="190" height="244" rx="2" fill="none" stroke="#8a5a0e" stroke-width="0.5"/>
+  <text x="200" y="658" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="4" fill="#6b4508">LIETUVIŠKA</text>
+  <!-- quince -->
+  <defs>
+    <radialGradient id="quince" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#fff2a8"/><stop offset="0.5" stop-color="#e8b91f"/><stop offset="1" stop-color="#9a6a0c"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(200 708)">
+    <path d="M2 -24 C1 -30 3 -34 6 -36" stroke="#4b3a1c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M5 -32 C16 -42 32 -38 34 -28 C22 -22 11 -25 5 -32 Z" fill="#4f7d34"/>
+    <path d="M0 -24 C12 -26 20 -18 21 -6 C26 2 25 16 14 24 C6 30 -6 30 -14 24 C-25 16 -26 2 -21 -6 C-20 -18 -12 -26 0 -24 Z" fill="url(#quince)"/>
+    <ellipse cx="-8" cy="-10" rx="5" ry="3.5" fill="#fff" opacity="0.5"/>
+  </g>
+  <text x="200" y="778" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#8a5a0e">Svarainių</text>
+  <text x="200" y="814" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="3" fill="#1a1010">TRAUKTINĖ</text>
+  <line x1="140" y1="832" x2="260" y2="832" stroke="#8a5a0e" stroke-width="0.8"/>
+  <circle cx="200" cy="832" r="2.5" fill="#8a5a0e"/>
+  <text x="200" y="856" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="2" fill="#3a2a20">35% vol · 0,5 l</text>
+</svg>

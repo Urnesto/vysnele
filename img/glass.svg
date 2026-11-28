@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260" role="img" aria-label="Taurelė su vyšnių trauktine">
+  <defs>
+    <linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b3213a"/><stop offset="1" stop-color="#4a0614"/>
+    </linearGradient>
+    <linearGradient id="gl" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.25" stop-color="#fff" stop-opacity="0.08"/>
+      <stop offset="0.8" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0.3"/>
+    </linearGradient>
+    <radialGradient id="c" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#e0445a"/><stop offset="0.55" stop-color="#9c1730"/><stop offset="1" stop-color="#4a0614"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="110" cy="236" rx="70" ry="10" fill="#000" opacity="0.35"/>
+  <!-- liquid -->
+  <path d="M64 110 L156 110 L148 216 Q147 226 137 226 L83 226 Q73 226 72 216 Z" fill="url(#liq)"/>
+  <ellipse cx="110" cy="110" rx="46" ry="7" fill="#c9344c"/>
+  <!-- glass -->
+  <path d="M56 50 L164 50 L150 218 Q148 232 134 232 L86 232 Q72 232 70 218 Z" fill="url(#gl)" stroke="#e8dcc4" stroke-opacity="0.55" stroke-width="2"/>
+  <ellipse cx="110" cy="50" rx="54" ry="8" fill="none" stroke="#e8dcc4" stroke-opacity="0.6" stroke-width="2"/>
+  <rect x="76" y="200" width="68" height="26" rx="6" fill="#fff" opacity="0.08"/>
+  <!-- cherry on rim -->
+  <path d="M168 44 C176 20 186 8 198 2" stroke="#4b3a1c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="164" cy="56" r="17" fill="url(#c)"/>
+  <ellipse cx="158" cy="50" rx="4.5" ry="3.2" fill="#fff" opacity="0.5"/>
+</svg>
